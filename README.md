@@ -3,6 +3,7 @@
 Free browser-based developer tools. No signup, no install.
 
 ## Data Format
+- [BestJSON](https://bestjson.com/) - Format and validate saved JSON locally in the browser, preserving original number tokens
 - [JSON Formatter](https://run-dev.com/tools/json-formatter/) - Format and validate JSON
 - [YAML Editor](https://run-dev.com/tools/yaml-editor/) - Edit YAML online
 - [XML Formatter](https://run-dev.com/tools/xml-formatter/) - Pretty-print XML
